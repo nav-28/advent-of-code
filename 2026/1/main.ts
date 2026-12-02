@@ -7,6 +7,7 @@ function getMaxNums(input: number[]) {
     map.set(num, (map.get(num) || 0) + 1);
   }
 
+  // Part 1 was desc, Part 2 is asc
   const arr = Array.from(map).sort((a, b) => a[1] - b[1]);
 
   return [arr[0], arr[1], arr[2]];
